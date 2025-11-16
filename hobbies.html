@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies - Mi Portafolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <div id="navbar"></div>
+
+    <main class="container mx-auto px-4 py-8 pt-20">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 text-center">Mis Hobbies</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-semibold mb-3 text-blue-600">Lectura</h2>
+                <p class="text-gray-600 mb-3">Libros de ciencia ficción y tecnología</p>
+                <div class="text-sm text-gray-500">
+                    <p class="font-semibold">Autores favoritos:</p>
+                    <ul class="list-disc list-inside mt-1">
+                        <li>Frank Kafka</li>
+                        <li>Antoine de Saint-Exupéry</li>
+                        <li>Miguel de Cervantes Saavedra</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-semibold mb-3 text-red-600">Voleibol</h2>
+                <p class="text-gray-600 mb-3">Práctica por gusto personal</p>
+                <div class="text-sm text-gray-500">
+                    <p class="font-semibold">Actividades:</p>
+                    <ul class="list-disc list-inside mt-1">
+                        <li>Partidos semanales</li>
+                        <li>Entrenamiento físico</li>
+                        <li>Competencias locales</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-semibold mb-3 text-green-600">Cocina</h2>
+                <p class="text-gray-600 mb-3">Realización de postres</p>
+                <div class="text-sm text-gray-500">
+                    <p class="font-semibold">Especialidades:</p>
+                    <ul class="list-disc list-inside mt-1">
+                        <li>Pay de piña</li>
+                        <li>Pay de limón</li>
+                        <li>Gelatina mosaico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

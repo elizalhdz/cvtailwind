@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Portafolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <div id="navbar"></div>
+
+    <main class="container mx-auto px-4 py-8 pt-20">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 text-center">Contacto </h1>
+        
+        <div class="bg-white p-6 rounded-lg shadow max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h2 class="text-xl font-semibold mb-4">Correo</h2>
+                    <p class="text-gray-600">a2231080213@alumnos.uat.edu.mx</p>
+                    <p class="text-gray-600">eliza@gmail.com</p>
+                </div>
+                <div>
+                    <h2 class="text-xl font-semibold mb-4">Telefono</h2>
+                    <p class="text-gray-600">834 156 23 81</p>
+                    <p class="text-gray-600">01 800 300 16.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
